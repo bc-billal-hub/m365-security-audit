@@ -1,0 +1,11 @@
+# Rapports générés : ils peuvent contenir des données client
+*.html
+*.json
+!samples/*.html
+!samples/*.json
+
+# Certificats et secrets
+*.pfx
+*.cer
+*.key
+.env
